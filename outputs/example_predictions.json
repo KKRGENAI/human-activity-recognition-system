@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "acc_x": 1.2,
+      "acc_y": 0.8,
+      "acc_z": 9.9,
+      "gyro_x": 0.08,
+      "gyro_y": 0.05,
+      "gyro_z": 0.03
+    },
+    "expected_prediction_example": {
+      "predicted_activity": "walking",
+      "confidence": 0.9954
+    }
+  },
+  {
+    "input": {
+      "acc_x": 3.1,
+      "acc_y": 2.4,
+      "acc_z": 10.7,
+      "gyro_x": 0.31,
+      "gyro_y": 0.24,
+      "gyro_z": 0.18
+    },
+    "expected_prediction_example": {
+      "predicted_activity": "running",
+      "confidence": 0.98
+    }
+  }
+]
